@@ -119,7 +119,7 @@
     </ul>
 
     <h2 id="calls">4. Calls</h2>
-    <p><strong>Calls between two people</strong> (voice and video): the audio and video go directly between the two phones and are encrypted end to end (WebRTC with DTLS-SRTP). When the phones cannot connect directly, the encrypted media passes through our relay server, which cannot see or hear it. To connect a call, the phones exchange network information, including IP addresses, through our server. If you do not answer a call, your phone does not send yours.</p>
+    <p><strong>Calls between two people</strong> (voice and video): the audio and video go directly between the two phones or browsers and are encrypted end to end (WebRTC with DTLS-SRTP). When the phones cannot connect directly, the encrypted media passes through our relay server, which cannot see or hear it. To connect a call, the phones exchange network information, including IP addresses, through our server. If you do not answer a call, your phone does not send yours.</p>
     <p><strong>Group calls</strong> go through our own media server: each phone sends its audio and video, encrypted on the way (DTLS-SRTP), to the server, which forwards them to the others in the call. The media server can technically access the audio and video while it forwards them, because group calls are <strong>not yet end-to-end encrypted</strong>. We do not record or store calls.</p>
 
     <h2 id="transfers">5. Where your information is processed</h2>
